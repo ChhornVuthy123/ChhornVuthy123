@@ -56,4 +56,4 @@ Portfolio:
 https://yourportfolio.com
 
 LinkedIn:
-[https://linkedin.com/in/yourname](https://www.linkedin.com/in/chhorn-vuthy-a0b624422)
+https://www.linkedin.com/in/chhorn-vuthy-a0b624422
