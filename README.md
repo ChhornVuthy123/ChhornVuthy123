@@ -50,10 +50,10 @@ I'm a Computer Science student from Cambodia.
 ## 📫 Contact
 
 Email:
-your@email.com
+vuthychhorn094@email.com
 
 Portfolio:
 https://yourportfolio.com
 
 LinkedIn:
-https://linkedin.com/in/yourname
+[https://linkedin.com/in/yourname](https://www.linkedin.com/in/chhorn-vuthy-a0b624422)
