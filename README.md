@@ -37,7 +37,7 @@ I enjoy turning ideas into practical software and continuously improving my skil
 ### Database
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlserver" />
 </p>
 
 **Also familiar with:** SQL Server · Oracle PL/SQL
